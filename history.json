@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-02",
+    "subscribers": 150,
+    "goal": 500
+  },
+  {
     "date": "2027-01-01",
     "subscribers": 147,
     "goal": 500
